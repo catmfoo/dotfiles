@@ -69,4 +69,6 @@ export NVM_DIR="$HOME/.nvm"
 FD=~/dev/fitdegree
 alias fit=$FD/scripts/fd-cli/bin/fit
 alias fddb="mysql $DB_FD_DEV fddb"
+export ANDROID_HOME="$HOME/Library/Android/sdk"
+export PATH="$PATH:$ANDROID_HOME/platform-tools"
 
