@@ -6,8 +6,9 @@
   "agent_servers": {
     "claude-acp": {
       "default_config_options": {
-        "fast": false,
-        "mode": "acceptEdits"
+        "model": "default",
+        "fast": true,
+        "mode": "plan"
       },
       "type": "registry"
     }
