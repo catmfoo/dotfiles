@@ -59,5 +59,3 @@ brew install php composer
 
 # make ~/dev folder
 
-# setup mailbox
-cd ~/dev && git clone git@github.com:catmfoo/mailbox.git
