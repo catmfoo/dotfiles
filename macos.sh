@@ -53,8 +53,8 @@ brew install tree-sitter-cli
 
 # language stuffs
 brew install nvm
-nvm install 20
-nvm alias default 20
+nvm install 22
+nvm alias default 22
 brew install php composer
 
 # make ~/dev folder
