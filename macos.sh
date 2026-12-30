@@ -19,10 +19,10 @@
 # install docker desktop
 # install jetbrains mono
 # install datagrip
+# install ghostty
 # install zed
 # install slack
 # install zoom
-# install photoshop
 # install xcode
 # install android studio
 # install karabiner elements (config in dotfiles)
