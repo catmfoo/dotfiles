@@ -19,7 +19,7 @@
 # install docker desktop
 # install jetbrains mono
 # install datagrip
-# install ghostty
+# install rex
 # install zed
 # install slack
 # install zoom
