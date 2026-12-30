@@ -24,3 +24,6 @@ git -C ~/.config/nvim switch master
 
 # set neovim config repo remote to ssh (so we can push)
 git -C ~/.config/nvim remote set-url origin git@github.com:catmfoo/kickstart.nvim.git
+
+# add original kickstart repo as "upstream" (so we can sync from it)
+git -C ~/.config/nvim remote add upstream https://github.com/nvim-lua/kickstart.nvim.git
