@@ -48,6 +48,9 @@ yadm bootstrap
 # tool stuffs
 brew install neovim nnn tmux ripgrep http-prompt git-delta neofetch sops
 
+# for nvim
+brew install tree-sitter-cli
+
 # language stuffs
 brew install nvm
 nvm install 20
