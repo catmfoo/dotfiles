@@ -15,6 +15,12 @@ gpg --import ~/.gnupg/gpg-private.asc
 echo "Generating less key binds"
 lesskey ~/.lesskey
 
-# set dotfiles repo remote to ssh
+# set dotfiles repo remote to ssh (so we can push)
 echo "Setting dotfiles repo remote to ssh"
 yadm remote set-url origin git@github.com:catmfoo/dotfiles.git
+
+# set neovim config repo branch to master (submodules don't start on a branch)
+git -C ~/.config/nvim switch master
+
+# set neovim config repo remote to ssh (so we can push)
+git -C ~/.config/nvim remote set-url origin git@github.com:catmfoo/kickstart.nvim.git
